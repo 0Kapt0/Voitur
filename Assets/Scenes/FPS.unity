@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 226343518}
   - component: {fileID: 226343517}
   - component: {fileID: 226343516}
+  - component: {fileID: 226343520}
   m_Layer: 0
   m_Name: BaliseC
   m_TagString: Untagged
@@ -231,6 +232,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &226343520
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 226343515}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07cad529d1105cd4b8c3ae5ea7033d24, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StationTarget
+  kind: 0
 --- !u!1 &482446725
 GameObject:
   m_ObjectHideFlags: 0
@@ -340,6 +354,7 @@ GameObject:
   - component: {fileID: 571899724}
   - component: {fileID: 571899723}
   - component: {fileID: 571899722}
+  - component: {fileID: 571899726}
   m_Layer: 0
   m_Name: ConsoleSortie
   m_TagString: Untagged
@@ -440,6 +455,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &571899726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 571899721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07cad529d1105cd4b8c3ae5ea7033d24, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StationTarget
+  kind: 1
 --- !u!1 &1029397135
 GameObject:
   m_ObjectHideFlags: 0
@@ -564,6 +592,7 @@ GameObject:
   - component: {fileID: 1049494358}
   - component: {fileID: 1049494357}
   - component: {fileID: 1049494356}
+  - component: {fileID: 1049494360}
   m_Layer: 0
   m_Name: BaliseA
   m_TagString: Untagged
@@ -664,6 +693,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1049494360
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1049494355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07cad529d1105cd4b8c3ae5ea7033d24, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StationTarget
+  kind: 0
 --- !u!1 &1142257531
 GameObject:
   m_ObjectHideFlags: 0
@@ -677,6 +719,7 @@ GameObject:
   - component: {fileID: 1142257535}
   - component: {fileID: 1142257534}
   - component: {fileID: 1142257536}
+  - component: {fileID: 1142257537}
   m_Layer: 2
   m_Name: Player
   m_TagString: Untagged
@@ -870,6 +913,27 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 129f3cfdb1c3af843a15837fd0c7487b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StationTrace
+--- !u!114 &1142257537
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1142257531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30fcb899459876d4b9088c1e50251cd4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StationMission
+  config: {fileID: 11400000, guid: cccb6c38d86b9d8438688f2f10cfea27, type: 2}
+  aim: {fileID: 1902965770}
+  door: {fileID: 1167286651}
+  targets:
+  - {fileID: 1049494360}
+  - {fileID: 1404799547}
+  - {fileID: 226343520}
+  - {fileID: 571899726}
+  - {fileID: 2042790750}
 --- !u!1 &1167286651
 GameObject:
   m_ObjectHideFlags: 0
@@ -994,6 +1058,7 @@ GameObject:
   - component: {fileID: 1404799545}
   - component: {fileID: 1404799544}
   - component: {fileID: 1404799543}
+  - component: {fileID: 1404799547}
   m_Layer: 0
   m_Name: BaliseB
   m_TagString: Untagged
@@ -1094,6 +1159,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1404799547
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1404799542}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07cad529d1105cd4b8c3ae5ea7033d24, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StationTarget
+  kind: 0
 --- !u!1001 &1423646396
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1205,6 +1283,7 @@ GameObject:
   - component: {fileID: 2042790748}
   - component: {fileID: 2042790747}
   - component: {fileID: 2042790746}
+  - component: {fileID: 2042790750}
   m_Layer: 0
   m_Name: Borne
   m_TagString: Untagged
@@ -1305,6 +1384,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2042790750
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2042790745}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07cad529d1105cd4b8c3ae5ea7033d24, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StationTarget
+  kind: 2
 --- !u!1 &2093291737
 GameObject:
   m_ObjectHideFlags: 0
